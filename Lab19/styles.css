@@ -206,7 +206,7 @@ footer{
         grid-gap: 1rem;
     }
     .routes h3{
-        grid-area: 1 2 2 3;
+        grid-area: 1 2 2 3;/*should be 1/1/2/4 so it spans over three columns and one row.*/
     }
     form{
         max-width: 500px;
